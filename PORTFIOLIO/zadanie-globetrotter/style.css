@@ -1,0 +1,149 @@
+@font-face
+{
+    src: url(fonts/poppins-regular.ttf);
+    font-family: poppins-regular;
+}
+
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    margin: 0;
+    font-family: poppins-regular;
+}
+
+nav
+{
+    background: #A0E080;
+}
+
+nav ul
+{
+    list-style-type: none;
+    padding: 0px;
+    display: flex;
+    justify-content: center;    
+}
+
+nav ul li a
+{
+    display: block;
+    padding: 15px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: all 0.4s;
+    
+}
+
+nav ul li a:hover
+{
+    background: #ffffff;
+}
+
+.tło
+{
+    background:  #E0F8D8;
+    margin: auto;
+    border: solid 2px #A0E080;
+    padding: 16px;
+}
+
+.prawo
+{
+    background:  #A0E080;
+    width: auto;
+    text-align: center;
+    padding: 13px;
+}
+
+.cointainer
+{
+    width: 1200px;
+    margin: auto;
+}
+
+
+
+.pomocniczy
+{
+    width: 1200px;
+    display: flex;
+}
+
+table.premium tr:nth-of-type(even)
+{
+    background: #F0F0F0 ;
+}
+
+tr td
+{
+    padding: 17px;
+    align-items: start;
+}
+
+th
+{
+    padding: 17px;
+    text-align: left;
+}
+
+.klasa
+{
+    text-align: center;
+    padding: 20px;
+    
+}
+
+.linki
+{
+    text-align: center;
+    padding: 13px;
+}
+
+.premium
+{
+    border-collapse: collapse;
+
+}
+
+.Miejsce 
+{
+    width: 10%;
+    white-space: nowrap;
+}
+
+.info 
+{
+    width: 90%;
+}
+
+.ekipa
+{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    text-align: center;
+}
+
+.zdj
+{
+    border-radius: 100%;
+}
+
+.globus
+{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 70px;
+}
+
+.flex
+{
+    display: flex;
+    flex: 1;
+    gap: 10px;
+}
