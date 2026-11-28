@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pl" class="theme-light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Godzilla</title>
+</head>
+
+<body>
+    <div class="container">
+        <main>
+            <nav>
+                <ul>
+                    <div class="flex2">
+                        <div class="pomocniczy">
+                            <li><a href="index.html">Strona Główna</a></li>
+                            <li><a href="galeria.html">Galeria</a></li>
+                            <li><a href="tabela.html">Wymiary</a></li>
+                            <li><a href="ciekawostki.html">Ciekawostki</a></li>
+                        </div>
+                        <div class="pomoc">
+                            <div class="switcher">
+                                <button class="light" id="switch" onclick="toggleTheme()"><img src="images/light.png"
+                                        alt="light" height="44px"></button>
+                                <button class="dark" id="switch" onclick="toggleThemeDark()"><img src="images/dark.png"
+                                        alt="dark" height="44px"></button>
+                            </div>
+                            <img class="logo" src="images/newlogo.webp" alt="banner">
+                        </div>
+                    </div>
+                </ul>
+            </nav>
+
+            <div class="cointainer">
+                
+
+
+
+
+                <h1>Strona Główna</h1>
+                <p class="tło"><b>Godzilla</b> (jap. ゴジラ Gojira) - fikcyjny gigantyczny potwór kaijū z serii filmów o
+                    tej samej nazwie. Po raz pierwszy pojawił się w filmie Godzilla z 1954. Prawa do niego posiada
+                    wytwórnia Tōhō. Jest jedną z najpopularniejszych ikon japońskiej popkultury. W zależności od medium
+                    jest kreowany na zagrożenie dla ludzkości albo jej obrońcę. Jego przeciwnikami często są inne
+                    gigantyczne potwory, czasem zsyłane na Ziemię przez kosmitów.</p>
+                <p><b>
+                        <h2>Geneza</h2>
+                    </b>
+
+                    Teizō Toshimitsu rzeźbiący ostateczny projekt potwora <br>
+
+                    Pomnik potwora na Hibiya Godzilla Square
+                    Godzilla powstał na potrzeby filmu Godzilla z 1954, wyprodukowanego przez wytwórnię Tōhō. Potwór
+                    miał być metaforą broni jądrowej i tak jak ona miał być nie do powstrzymania oraz niszczyć wszystko
+                    na swojej drodze. Reżyser filmu Ishirō Honda osobiście widział zniszczenia w Hiroszimie, spowodowane
+                    zrzuceniem bomby atomowej i chciał je wiernie odwzorować w filmie. Jednym z powodów posłużenia się
+                    metaforą był fakt, że broń jądrowa była w Japonii tematem tabu, do czego przyczyniła się zniesiona
+                    dopiero dwa lata wcześniej cenzura[10]. Film Godzilla był także inspirowany amerykańskim filmem
+                    Bestia z głębokości 20 000 sążni z 1953, w którym dinozaur Rhedosaurus w stanie hibernacji zostaje
+                    przebudzony wskutek testów broni jądrowej i atakuje Nowy Jork[11].</p><br>
+
+                <p><b>
+                        <h2>Charakterystyka</h2>
+                    </b>
+                    Godzilla miał różne cechy wyglądu i charakteru w zależności od źródła (filmu, serialu, komiksu
+                    itp.).
+                    Utrwaliły się jednak pewne elementy, które najczęściej pojawiają się w różnych wersjach[12].
+
+                    Najczęściej Godzilla jest przedstawiany jako ogromna i agresywna jaszczurka morska, pochodząca z
+                    czasów
+                    prehistorycznych i przebudzona wskutek promieniowania radioaktywnego[12]. Jest stworzeniem podobnym
+                    do
+                    dinozaura[11], będącego kombinacją tyranozaura, iguanodona, stegozaura i aligatora[13]. Jest pokryty
+                    czarną lub szarą łuską. Stoi i przemieszcza się na dwóch tylnych nogach oraz ma długi gruby
+                    segmentowany
+                    ogon[14].</p>
+
+
+
+                    <p><b>
+                        <h2>Zmiany wyglądu</h2>
+                    </b>
+                    Godzilla przeszła wiele zmian w wyglądzie przez lata - od przerażającego potwora w latach 50. do bardziej przyjaznej, niemal heroicznej postaci w późniejszych filmach. Zmieniały się także jej wielkość i moce w zależności od epoki.</p>
+
+                    <p><b>
+                        <h2>Ikoniczny ryk</h2>
+                    </b>
+                    Ryk Godzilli jest jednym z najbardziej rozpoznawalnych dźwięków w historii kina. Powstał dzięki kreatywnemu użyciu smyczków: dźwięk stworzono przez pocieranie rękawicy pokrytej żywicą o struny kontrabasu, a następnie przetworzono go elektronicznie.</p>
+
+                    <p><b>
+                        <h2>Symbolika jądrowa</h2>
+                    </b>
+                    Pierwszy film o Godzilli był metaforą dla strachu Japończyków przed bronią jądrową po zrzuceniu bomb atomowych na Hiroszimę i Nagasaki oraz testami broni jądrowej na Pacyfiku. Godzilla jest przedstawiana jako twór zmutowany przez promieniowanie.</p>
+
+
+            </div>
+
+
+            <p>
+            <footer>
+                <p class="prawo">
+                    Copyright &copy; by Szymon Opeldus <br>
+                    <a class="pis" href="https://pl.wikipedia.org/wiki/Godzilla">Wikipedia<br>
+                </p>
+            </footer>
+            </p>
+
+        </main>
+    </div>
+
+
+    <script>
+        function setTheme(themeName) {
+            localStorage.setItem('theme', themeName);
+            document.documentElement.className = themeName;
+        }
+        function toggleTheme() {
+            if (localStorage.getItem('theme') === 'theme-dark') {
+                setTheme('theme-light');
+            }
+        }
+
+        function toggleThemeDark() {
+            if (localStorage.getItem('theme') === 'theme-light') {
+                setTheme('theme-dark');
+            }
+        }
+
+        function applySavedTheme() {
+            const savedtheme = localStorage.getItem('theme');
+            if (savedtheme) {
+                document.documentElement.className = savedtheme;
+            } else {
+                setTheme('theme-light');
+            }
+        }
+
+        window.onload = applySavedTheme;
+
+
+
+    </script>
+</body>
+
+</html>
