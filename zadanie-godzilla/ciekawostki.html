@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Godzilla</title>
+</head>
+
+<body>
+    <main>
+        <nav>
+            <ul>
+                <div class="flex2">
+                    <div class="pomocniczy">
+                        <li><a href="index.html">Strona Główna</a></li>
+                        <li><a href="galeria.html">Galeria</a></li>
+                        <li><a href="tabela.html">Wymiary</a></li>
+                        <li><a href="ciekawostki.html">Ciekawostki</a></li>
+                    </div>
+                    <div class="pomoc">
+                        <div class="switcher">
+                            <button class="light" id="switch" onclick="toggleTheme()"><img src="images/light.png"
+                                    alt="light" height="44px"></button>
+                            <button class="dark" id="switch" onclick="toggleThemeDark()"><img src="images/dark.png"
+                                    alt="dark" height="44px"></button>
+                        </div>
+                        <img class="logo" src="images/newlogo.webp" alt="banner">
+                    </div>
+                </div>
+            </ul>
+        </nav>
+
+        <div class="cointainer">
+
+            <h1>Ciekawostki</h1>
+            <ul>
+                <p><li><b>Godzilla ma własną piosenkę rapową!</b><br>
+                    W 1993 roku amerykańska grupa Blue Öyster Cult nagrała piosenkę „Godzilla”, która stała się kultowym
+                    utworem wśród fanów. Ale to nie wszystko - w 2020 roku raper Eminem wydał utwór o tym samym tytule,
+                    a jego szybki rap ustanowił rekord prędkości słów na sekundę.<br></li></p>
+                <p><li><b>Godzilla była ambasadorem Japonii!</b><br>
+                    W 2015 roku Godzilla została mianowana oficjalnym ambasadorem turystycznym dzielnicy Shinjuku w
+                    Tokio. Wystawiono nawet specjalny certyfikat, a na jednym z budynków w dzielnicy znajduje się
+                    ogromna replika jej głowy.<br></li></p>
+                <p><li><b>Godzilla ma swoje sushi!</b><br>
+                    W Japonii można spróbować sushi inspirowanego Godzillą. Często są to dania o ostrym smaku,
+                    nawiązujące do "ognistego oddechu" potwora. W niektórych restauracjach podaje się także deser w
+                    kształcie stopy Godzilli.<br></li></p>
+                <p><li><b>Pierwszy kostium Godzilli był tak ciężki, że aktor mdlał na planie</b><br>
+                    Haruo Nakajima, który grał Godzillę w pierwszych filmach, nosił kostium ważący ponad 100 kg. W
+                    wysokiej temperaturze i ograniczonej wentylacji zdarzało mu się tracić przytomność. Mimo to, grał
+                    potwora przez kolejne 12 filmów!<br></li></p>
+                <p><li><b>Najdroższy plakat filmowy</b><br>
+                    Plakat z pierwszego filmu o Godzilli z 1954 roku jest jednym z najdroższych plakatów filmowych na
+                    świecie. W 2017 roku został sprzedany na aukcji za ponad 50 tysięcy dolarów.<br></li></p>
+                <p><li><b>Nietypowe pojedynki</b><br>
+                    Godzilla nie zawsze walczyła z gigantycznymi potworami. W jednym z japońskich programów wystąpiła w
+                    zabawnej parodii, w której zmierzyła się… z maskotką Hello Kitty.<br></li></p>
+                <p><li><b>Zainspirowała powstanie Pokémonów</b><br>
+                    Twórcy Pokémonów, zwłaszcza postać Tyranitara, przyznali, że ich inspiracją była Godzilla. Wiele
+                    Pokémonów nawiązuje wyglądem i mocami do klasycznych japońskich kaiju.<br></li></p>
+                <p><li><b>Obywatelstwo USA</b><br>
+                    W 2004 roku Godzilla została honorowym obywatelem miasta Los Angeles, co pokazuje, jak bardzo
+                    wpłynęła na kulturę Zachodu, mimo że jest japońskim potworem.<br></li></p>
+                <p><li><b>Godzilla ma rekord Guinnessa</b><br>
+                    Godzilla została wpisana do Księgi Rekordów Guinnessa jako najdłużej istniejąca seria filmowa o
+                    potworze - od jej debiutu w 1954 roku do dziś powstało ponad 30 filmów.<br></li></p>
+                <p><li><b>Zagrała w reklamach</b><br>
+                    Godzilla wystąpiła w licznych reklamach, m.in. Snickersa i Toyota Prius, gdzie zamiast niszczyć
+                    miasta… pomaga ludziom. To pokazuje, jak bardzo przeszła od strasznego potwora do popkulturowej
+                    ikony.<br>a</li></p>
+            </ul>
+
+        </div>
+
+
+        <p>
+        <footer>
+            <p class="prawo">
+                Copyright &copy; by Szymon Opeldus <br>
+                <a class="pis" href="https://pl.wikipedia.org/wiki/Godzilla">Wikipedia</a><br>
+            </p>
+        </footer>
+        </p>
+
+    </main>
+
+
+    <script>
+        function setTheme(themeName) {
+            localStorage.setItem('theme', themeName);
+            document.documentElement.className = themeName;
+        }
+        function toggleTheme() {
+            if (localStorage.getItem('theme') === 'theme-dark') {
+                setTheme('theme-light');
+            }
+        }
+
+        function toggleThemeDark() {
+            if (localStorage.getItem('theme') === 'theme-light') {
+                setTheme('theme-dark');
+            }
+        }
+
+        function applySavedTheme() {
+            const savedtheme = localStorage.getItem('theme');
+            if (savedtheme) {
+                document.documentElement.className = savedtheme;
+            } else {
+                setTheme('theme-light');
+            }
+        }
+
+        window.onload = applySavedTheme;
+
+
+
+    </script>
+</body>
+
+</html>

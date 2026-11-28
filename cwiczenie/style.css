@@ -1,0 +1,94 @@
+main
+{
+    width: 1000px;
+    margin: auto;
+}
+h1
+{
+    text-align: center;
+    color: #00c37a;
+    font-size: 47px;
+}
+
+nav
+{
+    text-align: center;
+
+}
+
+h2
+{
+    text-align: center;
+    background-color: #9ed700;
+    color: white;
+}
+
+img
+{
+    text-align: center;
+    width: 150px;
+}
+
+footer
+{
+    text-align: center;
+    
+}
+
+body
+{
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+a
+{
+    padding: 13px;
+    color: #f42900;
+}
+
+.me-link
+{
+    color: #f42900;
+}
+
+b
+{
+color: #00c37a;
+}
+
+/* box-shadow: 10 px 10px 15px rgba(0,0,0,0.5)*/
+
+table
+{
+    text-align: center;
+    border-collapse: collapse;
+}
+
+td, th
+{
+    border: 1px solid #00C37A;
+    padding: 5px;
+}
+
+img
+{
+    text-align: center;
+}
+
+.płachcica
+{
+    width: 400px;
+    text-align: center;
+    box-shadow: 6px 6px 10px rgba(0,0,0,0.5);
+    margin-left: 84px;
+    margin-right: -70px;
+    margin-top: 10px;
+}
+
+.premium
+{
+    margin-left: 428px;
+    width: 140px;
+    margin-bottom: 20px;
+}
